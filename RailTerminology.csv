@@ -1,0 +1,51 @@
+locomotive,powerful engine used to pull trains,mechanical
+wagon,vehicle for transporting goods or passengers,mechanical
+rail,steel bar forming track for trains,mechanical
+signal,device conveying information to train drivers,electrical
+pantograph,apparatus collecting current from overhead lines,electrical
+tunnel,underground passage for trains,civil
+viaduct,bridge carrying railway over valley,civil
+embankment,raised bank to carry railway,civil
+switch,device for transferring trains between tracks,mechanical
+controller,device for regulating train systems,electrical
+scheduling,planning train timetables,electrical
+reservation,booking system for seats,electrical
+bogie,framework carrying wheelset under vehicle,mechanical
+coupler,device connecting rail vehicles,mechanical
+axle,rotating shaft for wheels,mechanical
+bearing,component reducing friction in moving parts,mechanical
+gear,transmission mechanism for power transfer,mechanical
+traction motor,electric motor driving wheels,electrical
+transformer,device converting voltage levels,electrical
+inverter,device converting DC to AC power,electrical
+compressor,device producing compressed air,mechanical
+brake system,equipment for slowing stopping train,mechanical
+pneumatic valve,air-controlled flow regulator,mechanical
+hydraulic pump,device for fluid power transmission,mechanical
+sensor,device detecting measuring physical parameters,electrical
+actuator,device converting energy into motion,mechanical
+drive shaft,rotating component transmitting torque,mechanical
+bearing housing,enclosure for bearing assembly,mechanical
+wheel flange,rim projecting from wheel edge,mechanical
+rail fastener,device securing rail to sleeper,mechanical
+overhead line,wires supplying electric power,electrical
+third rail,additional rail providing power,electrical
+converter,device changing electrical characteristics,electrical
+relay,electrically operated switch,electrical
+circuit breaker,automatic electrical protection device,electrical
+power supply,source of electrical energy,electrical
+control panel,interface for system monitoring,electrical
+communication system,equipment for data transmission,electrical
+signaling system,equipment for train movement control,electrical
+interlocking system,safety system for route setting,electrical
+train control,automated train operation system,electrical
+foundation,substructure supporting track,civil
+culvert,drainage structure under track,civil
+retaining wall,structure holding back earth,civil
+bridge structure,construction spanning obstacle,civil
+track bed,layer supporting railway track,civil
+drainage system,network for water removal,civil
+gradient,slope of railway track,civil
+tunnel lining,internal tunnel surface coating,civil
+railway crossing,intersection of road and track,civil
+platform,area for passenger boarding,civil
